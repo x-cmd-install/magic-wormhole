@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T18:38:39Z
+  collectedAt: 2026-12-03T22:22:57Z
 timeline:
   created: 2015-02-10
   lastCommit: 2026-11-26
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 23134
+  star: 23136
   watcher: 204
   fork: 773
   release: 0
@@ -33,7 +33,7 @@ language:
 totalBytes: 963542
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 4
     openPR: 2
@@ -41,7 +41,7 @@ recent:
     openIssue: 1
     commit: 4
   last60d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 12
     openPR: 2
@@ -49,7 +49,7 @@ recent:
     openIssue: 1
     commit: 17
   last90d:
-    since: 2026-09-03
+    since: 2026-09-04
     release: 0
     mergedPR: 12
     openPR: 2
@@ -57,7 +57,7 @@ recent:
     openIssue: 1
     commit: 17
   last180d:
-    since: 2026-06-05
+    since: 2026-06-06
     release: 0
     mergedPR: 23
     openPR: 5
@@ -65,15 +65,15 @@ recent:
     openIssue: 4
     commit: 30
   last360d:
-    since: 2025-12-07
+    since: 2025-12-08
     release: 0
-    mergedPR: 42
+    mergedPR: 40
     openPR: 8
     closedIssue: 12
     openIssue: 7
     commit: 62
   last720d:
-    since: 2024-12-12
+    since: 2024-12-13
     release: 0
     mergedPR: 101
     openPR: 12
@@ -89,7 +89,7 @@ total:
   commit: 2421
 ---
 path: /home/runner/.x-repo/github.com/magic-wormhole/magic-wormhole
-collectedAt: 2026-12-02T18:38:40Z
+collectedAt: 2026-12-03T22:22:59Z
 loc:
   Python:
     code: 20385
