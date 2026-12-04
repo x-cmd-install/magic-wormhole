@@ -52,29 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 4 | 2 | 0 | 1 | 4 |
-| last60d | 2026-10-04 | 0 | 12 | 2 | 1 | 1 | 17 |
-| 90d | 2026-09-04 | 0 | 12 | 2 | 2 | 1 | 17 |
-| last180d | 2026-06-06 | 0 | 23 | 5 | 6 | 4 | 30 |
-| 360d | 2025-12-08 | 0 | 40 | 8 | 12 | 7 | 62 |
-| last720d | 2024-12-13 | 0 | 101 | 12 | 38 | 29 | 627 |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/magic-wormhole). **20** are ✅ on the latest upstream release, **70** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.18.0` | ⚠️ outdated |
-| Debian 14 | `0.18.0` | ⚠️ outdated |
-| Debian 13 | `0.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.18.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.0` | ⚠️ outdated |
-| Arch | `0.25.0` | ✅ latest |
-| Homebrew | `0.25.0` | ✅ latest |
-| Nix unstable | `0.25.0` | ✅ latest |
-| Void | `0.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
+| 30d | 2026-11-04 | 0 | 4 | 2 | 0 | 0 | 4 |
+| last60d | 2026-10-05 | 0 | 12 | 2 | 1 | 1 | 17 |
+| 90d | 2026-09-05 | 0 | 12 | 2 | 2 | 1 | 17 |
+| last180d | 2026-06-07 | 0 | 23 | 5 | 6 | 4 | 30 |
+| 360d | 2025-12-09 | 0 | 39 | 8 | 12 | 6 | 62 |
+| last720d | 2024-12-14 | 0 | 101 | 12 | 38 | 29 | 627 |
 
 ## Improve this data
 
@@ -85,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T22:23:08Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T11:43:39Z._

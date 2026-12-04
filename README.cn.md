@@ -52,29 +52,12 @@ x install magic-wormhole
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 4 | 2 | 0 | 1 | 4 |
-| last60d | 2026-10-04 | 0 | 12 | 2 | 1 | 1 | 17 |
-| 90d | 2026-09-04 | 0 | 12 | 2 | 2 | 1 | 17 |
-| last180d | 2026-06-06 | 0 | 23 | 5 | 6 | 4 | 30 |
-| 360d | 2025-12-08 | 0 | 40 | 8 | 12 | 7 | 62 |
-| last720d | 2024-12-13 | 0 | 101 | 12 | 38 | 29 | 627 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/magic-wormhole) 上共有 **96** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**70** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.18.0` | ⚠️ outdated |
-| Debian 14 | `0.18.0` | ⚠️ outdated |
-| Debian 13 | `0.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.18.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.0` | ⚠️ outdated |
-| Arch | `0.25.0` | ✅ latest |
-| Homebrew | `0.25.0` | ✅ latest |
-| Nix unstable | `0.25.0` | ✅ latest |
-| Void | `0.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
+| 30d | 2026-11-04 | 0 | 4 | 2 | 0 | 0 | 4 |
+| last60d | 2026-10-05 | 0 | 12 | 2 | 1 | 1 | 17 |
+| 90d | 2026-09-05 | 0 | 12 | 2 | 2 | 1 | 17 |
+| last180d | 2026-06-07 | 0 | 23 | 5 | 6 | 4 | 30 |
+| 360d | 2025-12-09 | 0 | 39 | 8 | 12 | 6 | 62 |
+| last720d | 2024-12-14 | 0 | 101 | 12 | 38 | 29 | 627 |
 
 ## 改进这些数据
 
@@ -85,4 +68,4 @@ magic-wormhole 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T22:23:09Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T11:43:40Z._
