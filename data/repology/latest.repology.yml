@@ -1,3 +1,25 @@
+- repo: homebrew
+  srcname: magic-wormhole
+  visiblename: magic-wormhole
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Securely transfers data between computers
+- repo: gnuguix
+  srcname: magic-wormhole
+  binname: magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.21.1
+  origversion: null
+  status: outdated
+  summary: Securely transfer data between computers
+- repo: homebrew
+  srcname: magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.25.0
+  origversion: null
+  status: newest
+  summary: Securely transfers data between computers
 - repo: alt_p11
   srcname: magic-wormhole
   binnames:
@@ -58,9 +80,9 @@
   srcname: magic-wormhole
   binname: magic-wormhole
   visiblename: magic-wormhole
-  version: 0.24.0
-  origversion: 0.24.0-1
-  status: outdated
+  version: 0.25.0
+  origversion: 0.25.0-1
+  status: newest
   summary: Securely transfer data between computers
   licenses:
     - MIT
@@ -265,28 +287,6 @@
     - bofh@freebsd.org
   categories:
     - net
-- repo: gnuguix
-  srcname: magic-wormhole
-  binname: magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.21.1
-  origversion: null
-  status: outdated
-  summary: Securely transfer data between computers
-- repo: homebrew
-  srcname: magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.25.0
-  origversion: null
-  status: newest
-  summary: Securely transfers data between computers
-- repo: homebrew
-  srcname: magic-wormhole
-  visiblename: magic-wormhole
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Securely transfers data between computers
 - repo: kali_rolling
   subrepo: main
   srcname: magic-wormhole
@@ -386,8 +386,8 @@
   licenses:
     - MIT
 - repo: nix_stable_24_05
-  srcname: python312Packages.magic-wormhole
-  visiblename: python3.12-magic-wormhole
+  srcname: python311Packages.magic-wormhole
+  visiblename: python3.11-magic-wormhole
   version: 0.14.0
   origversion: null
   status: outdated
@@ -397,10 +397,10 @@
   licenses:
     - MIT
   categories:
-    - python312Packages
+    - python311Packages
 - repo: nix_stable_24_05
-  srcname: python311Packages.magic-wormhole
-  visiblename: python3.11-magic-wormhole
+  srcname: python312Packages.magic-wormhole
+  visiblename: python3.12-magic-wormhole
   version: 0.14.0
   origversion: null
   status: outdated
@@ -410,7 +410,7 @@
   licenses:
     - MIT
   categories:
-    - python311Packages
+    - python312Packages
 - repo: nix_stable_24_11
   srcname: magic-wormhole
   visiblename: magic-wormhole
@@ -449,17 +449,6 @@
   categories:
     - python312Packages
 - repo: nix_stable_25_05
-  srcname: magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.18.0
-  origversion: null
-  status: outdated
-  summary: Securely transfer data between computers
-  maintainers:
-    - martin.joerg@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
   srcname: python312Packages.magic-wormhole
   visiblename: python3.12-magic-wormhole
   version: 0.18.0
@@ -485,10 +474,10 @@
     - MIT
   categories:
     - python313Packages
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: magic-wormhole
   visiblename: magic-wormhole
-  version: 0.24.0
+  version: 0.18.0
   origversion: null
   status: outdated
   summary: Securely transfer data between computers
@@ -522,7 +511,7 @@
     - MIT
   categories:
     - python313Packages
-- repo: nix_stable_26_05
+- repo: nix_stable_25_11
   srcname: magic-wormhole
   visiblename: magic-wormhole
   version: 0.24.0
@@ -534,8 +523,33 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.24.0
+  origversion: null
+  status: outdated
+  summary: Securely transfer data between computers
+  maintainers:
+    - martin.joerg@gmail.com
+  licenses:
+    - MIT
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: magic-wormhole
+  binnames:
+    - magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.12.0
+  origversion: 0.12.0-1.1
+  status: outdated
+  maintainers:
+    - anarcat@debian.org
+    - jrollins@finestructure.net
+  categories:
+    - misc
+- repo: nix_stable_26_05
   srcname: python314Packages.magic-wormhole
-  visiblename: python3.14-magic-wormhole
+  visiblename: magic-wormhole
   version: 0.24.0
   origversion: null
   status: outdated
@@ -546,21 +560,9 @@
     - MIT
   categories:
     - python314Packages
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: python-magic-wormhole
-  visiblename: python-magic-wormhole
-  version: 0.10.5
-  origversion: 0.10.5-bp156.4.2
-  status: outdated
-  summary: Securely transfer data between computers
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages/Python
 - repo: nix_stable_26_05
   srcname: python313Packages.magic-wormhole
-  visiblename: python3.13-magic-wormhole
+  visiblename: magic-wormhole
   version: 0.24.0
   origversion: null
   status: outdated
@@ -573,7 +575,7 @@
     - python313Packages
 - repo: nix_stable_26_11
   srcname: python313Packages.magic-wormhole
-  visiblename: python3.13-magic-wormhole
+  visiblename: magic-wormhole
   version: 0.25.0
   origversion: null
   status: newest
@@ -585,19 +587,8 @@
   categories:
     - python313Packages
 - repo: nix_stable_26_11
-  srcname: magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.25.0
-  origversion: null
-  status: newest
-  summary: Securely transfer data between computers
-  maintainers:
-    - martin.joerg@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_11
   srcname: python314Packages.magic-wormhole
-  visiblename: python3.14-magic-wormhole
+  visiblename: magic-wormhole
   version: 0.25.0
   origversion: null
   status: newest
@@ -608,6 +599,28 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_stable_26_11
+  srcname: magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.25.0
+  origversion: null
+  status: newest
+  summary: Securely transfer data between computers
+  maintainers:
+    - martin.joerg@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: magic-wormhole
+  visiblename: magic-wormhole
+  version: 0.25.0
+  origversion: null
+  status: newest
+  summary: Securely transfer data between computers
+  maintainers:
+    - martin.joerg@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: python314Packages.magic-wormhole
   visiblename: magic-wormhole
@@ -621,17 +634,6 @@
     - MIT
   categories:
     - python314Packages
-- repo: nix_unstable
-  srcname: magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.25.0
-  origversion: null
-  status: newest
-  summary: Securely transfer data between computers
-  maintainers:
-    - martin.joerg@gmail.com
-  licenses:
-    - MIT
 - repo: nix_unstable
   srcname: python313Packages.magic-wormhole
   visiblename: magic-wormhole
@@ -663,6 +665,18 @@
   visiblename: python-magic-wormhole
   version: 0.10.5
   origversion: 0.10.5-bp155.3.12
+  status: outdated
+  summary: Securely transfer data between computers
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages/Python
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: python-magic-wormhole
+  visiblename: python-magic-wormhole
+  version: 0.10.5
+  origversion: 0.10.5-bp156.4.2
   status: outdated
   summary: Securely transfer data between computers
   licenses:
@@ -803,20 +817,6 @@
   summary: Securely transfer data between computers
   maintainers:
     - warner-magic-wormhole@lothar.com
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: magic-wormhole
-  binnames:
-    - magic-wormhole
-  visiblename: magic-wormhole
-  version: 0.12.0
-  origversion: 0.12.0-1.1
-  status: outdated
-  maintainers:
-    - anarcat@debian.org
-    - jrollins@finestructure.net
-  categories:
-    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: magic-wormhole
