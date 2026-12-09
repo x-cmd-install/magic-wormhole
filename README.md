@@ -42,39 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,142 · **Forks**: 775 · **Open issues**: 415 · **Contributors**: 93
+- **Stars**: 23,147 · **Forks**: 777 · **Open issues**: 416 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 272 · **Open PRs**: 17 · **Closed issues**: 249 · **Open issues**: 166 · **Commits**: 2425
+- **Releases**: 0 · **Merged PRs**: 272 · **Open PRs**: 19 · **Closed issues**: 249 · **Open issues**: 167 · **Commits**: 2425
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 2 | 2 | 0 | 1 | 5 |
-| last60d | 2026-10-09 | 0 | 13 | 3 | 0 | 2 | 19 |
-| 90d | 2026-09-09 | 0 | 13 | 3 | 2 | 2 | 20 |
-| last180d | 2026-06-11 | 0 | 24 | 6 | 6 | 5 | 33 |
-| 360d | 2025-12-13 | 0 | 39 | 9 | 12 | 6 | 64 |
-| last720d | 2024-12-18 | 0 | 102 | 13 | 38 | 29 | 631 |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/magic-wormhole). **21** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.18.0` | ⚠️ outdated |
-| Debian 14 | `0.18.0` | ⚠️ outdated |
-| Debian 13 | `0.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.18.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.0` | ⚠️ outdated |
-| Arch | `0.25.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.25.0` | ✅ latest |
-| Void | `0.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
+| 30d | 2026-11-09 | 0 | 2 | 4 | 0 | 2 | 5 |
+| last60d | 2026-10-10 | 0 | 12 | 5 | 0 | 3 | 19 |
+| 90d | 2026-09-10 | 0 | 13 | 5 | 2 | 3 | 20 |
+| last180d | 2026-06-12 | 0 | 24 | 8 | 6 | 6 | 33 |
+| 360d | 2025-12-14 | 0 | 39 | 11 | 12 | 7 | 64 |
+| last720d | 2024-12-19 | 0 | 102 | 15 | 38 | 30 | 631 |
 
 ## Improve this data
 
@@ -85,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T08:43:50Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T08:04:19Z._
