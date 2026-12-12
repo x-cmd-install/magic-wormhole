@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,155 · **Forks**: 777 · **Open issues**: 416 · **Contributors**: 93
+- **Stars**: 23,158 · **Forks**: 777 · **Open issues**: 416 · **Contributors**: 93
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 4 | 5 | 1 | 1 | 8 |
-| last60d | 2026-10-12 | 0 | 14 | 6 | 1 | 2 | 22 |
-| 90d | 2026-09-12 | 0 | 15 | 6 | 3 | 2 | 23 |
-| last180d | 2026-06-14 | 0 | 26 | 9 | 7 | 5 | 36 |
-| 360d | 2025-12-16 | 0 | 40 | 12 | 12 | 6 | 67 |
-| last720d | 2024-12-21 | 0 | 104 | 16 | 39 | 29 | 636 |
+| 30d | 2026-11-12 | 0 | 4 | 5 | 1 | 1 | 8 |
+| last60d | 2026-10-13 | 0 | 14 | 6 | 1 | 2 | 22 |
+| 90d | 2026-09-13 | 0 | 15 | 6 | 3 | 2 | 23 |
+| last180d | 2026-06-15 | 0 | 26 | 9 | 7 | 5 | 36 |
+| 360d | 2025-12-17 | 0 | 40 | 12 | 12 | 6 | 67 |
+| last720d | 2024-12-22 | 0 | 104 | 16 | 39 | 29 | 636 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T12:23:40Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T12:32:38Z._
