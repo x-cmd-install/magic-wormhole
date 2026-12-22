@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,171 · **Forks**: 782 · **Open issues**: 417 · **Contributors**: 93
+- **Stars**: 23,173 · **Forks**: 782 · **Open issues**: 417 · **Contributors**: 93
 
 ## Totals (cumulative)
 
@@ -52,12 +52,29 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 4 | 11 | 1 | 2 | 6 |
-| last60d | 2026-10-22 | 0 | 11 | 12 | 1 | 3 | 15 |
-| 90d | 2026-09-22 | 0 | 15 | 12 | 3 | 3 | 23 |
-| last180d | 2026-06-24 | 0 | 25 | 15 | 7 | 6 | 34 |
-| 360d | 2025-12-26 | 0 | 40 | 18 | 12 | 7 | 63 |
-| last720d | 2024-12-31 | 0 | 104 | 22 | 39 | 30 | 636 |
+| 30d | 2026-11-22 | 0 | 4 | 11 | 1 | 2 | 6 |
+| last60d | 2026-10-23 | 0 | 11 | 12 | 1 | 3 | 15 |
+| 90d | 2026-09-23 | 0 | 15 | 12 | 3 | 3 | 23 |
+| last180d | 2026-06-25 | 0 | 25 | 15 | 7 | 6 | 34 |
+| 360d | 2025-12-27 | 0 | 40 | 18 | 11 | 7 | 63 |
+| last720d | 2025-01-01 | 0 | 104 | 22 | 39 | 30 | 636 |
+
+## Distribution status
+
+Reported by **96** distros on [repology.org](https://repology.org/project/magic-wormhole). **22** are ✅ on the latest upstream release, **66** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.18.0` | ⚠️ outdated |
+| Debian 14 | `0.18.0` | ⚠️ outdated |
+| Debian 13 | `0.18.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.18.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.12.0` | ⚠️ outdated |
+| Arch | `0.25.0` | ✅ latest |
+| Homebrew | `0.25.0` | ✅ latest |
+| Nix unstable | `0.25.0` | ✅ latest |
+| Void | `0.24.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +85,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T02:46:33Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T04:26:59Z._
