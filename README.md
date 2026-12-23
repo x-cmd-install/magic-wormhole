@@ -14,12 +14,12 @@ x install magic-wormhole
 
 ## Code insight
 
-Total: **26,684** lines of code across **118** files in the top 5 languages.
+Total: **26,739** lines of code across **118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 20,411 | 2,660 | 4,166 | 99 |
-| ReStructuredText | 3,026 | 0 | 861 | 16 |
+| Python | 20,496 | 2,662 | 4,185 | 99 |
+| ReStructuredText | 3,027 | 0 | 861 | 16 |
 | Svg | 1,998 | 1 | 1 | 1 |
 | JavaScript | 840 | 130 | 106 | 1 |
 | Css | 77 | 4 | 19 | 1 |
@@ -42,39 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,173 · **Forks**: 782 · **Open issues**: 417 · **Contributors**: 93
+- **Stars**: 23,177 · **Forks**: 783 · **Open issues**: 418 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 274 · **Open PRs**: 26 · **Closed issues**: 250 · **Open issues**: 167 · **Commits**: 2430
+- **Releases**: 0 · **Merged PRs**: 277 · **Open PRs**: 24 · **Closed issues**: 254 · **Open issues**: 164 · **Commits**: 2436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 4 | 11 | 1 | 2 | 6 |
-| last60d | 2026-10-23 | 0 | 11 | 12 | 1 | 3 | 15 |
-| 90d | 2026-09-23 | 0 | 15 | 12 | 3 | 3 | 23 |
-| last180d | 2026-06-25 | 0 | 25 | 15 | 7 | 6 | 34 |
-| 360d | 2025-12-27 | 0 | 40 | 18 | 11 | 7 | 63 |
-| last720d | 2025-01-01 | 0 | 104 | 22 | 39 | 30 | 636 |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/magic-wormhole). **22** are ✅ on the latest upstream release, **66** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.18.0` | ⚠️ outdated |
-| Debian 14 | `0.18.0` | ⚠️ outdated |
-| Debian 13 | `0.18.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.18.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.0` | ⚠️ outdated |
-| Arch | `0.25.0` | ✅ latest |
-| Homebrew | `0.25.0` | ✅ latest |
-| Nix unstable | `0.25.0` | ✅ latest |
-| Void | `0.24.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
+| 30d | 2026-11-23 | 0 | 7 | 9 | 2 | 2 | 9 |
+| last60d | 2026-10-24 | 0 | 13 | 10 | 2 | 3 | 18 |
+| 90d | 2026-09-24 | 0 | 18 | 10 | 4 | 3 | 26 |
+| last180d | 2026-06-26 | 0 | 28 | 13 | 8 | 6 | 37 |
+| 360d | 2025-12-28 | 0 | 43 | 16 | 11 | 7 | 66 |
+| last720d | 2025-01-02 | 0 | 107 | 20 | 42 | 28 | 642 |
 
 ## Improve this data
 
@@ -85,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T04:26:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T03:43:10Z._
