@@ -14,12 +14,12 @@ x install magic-wormhole
 
 ## Code insight
 
-Total: **26,739** lines of code across **118** files in the top 5 languages.
+Total: **26,744** lines of code across **118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 20,496 | 2,662 | 4,185 | 99 |
-| ReStructuredText | 3,027 | 0 | 861 | 16 |
+| ReStructuredText | 3,032 | 0 | 861 | 16 |
 | Svg | 1,998 | 1 | 1 | 1 |
 | JavaScript | 840 | 130 | 106 | 1 |
 | Css | 77 | 4 | 19 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,180 · **Forks**: 785 · **Open issues**: 418 · **Contributors**: 95
+- **Stars**: 23,183 · **Forks**: 786 · **Open issues**: 418 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 277 · **Open PRs**: 25 · **Closed issues**: 254 · **Open issues**: 164 · **Commits**: 2436
+- **Releases**: 0 · **Merged PRs**: 278 · **Open PRs**: 25 · **Closed issues**: 255 · **Open issues**: 163 · **Commits**: 2438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 6 | 10 | 2 | 2 | 9 |
-| last60d | 2026-10-27 | 0 | 13 | 11 | 2 | 3 | 18 |
-| 90d | 2026-09-27 | 0 | 18 | 11 | 4 | 3 | 26 |
-| last180d | 2026-06-29 | 0 | 27 | 14 | 8 | 6 | 37 |
-| 360d | 2025-12-31 | 0 | 42 | 17 | 11 | 7 | 66 |
-| last720d | 2025-01-05 | 0 | 107 | 21 | 42 | 28 | 642 |
+| 30d | 2026-11-27 | 0 | 7 | 9 | 3 | 1 | 10 |
+| last60d | 2026-10-28 | 0 | 14 | 11 | 3 | 2 | 16 |
+| 90d | 2026-09-28 | 0 | 19 | 11 | 4 | 2 | 27 |
+| last180d | 2026-06-30 | 0 | 28 | 14 | 9 | 5 | 37 |
+| 360d | 2026-01-01 | 0 | 43 | 17 | 12 | 6 | 67 |
+| last720d | 2025-01-06 | 0 | 108 | 21 | 43 | 27 | 644 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T03:28:32Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T02:56:35Z._
