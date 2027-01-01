@@ -26,7 +26,7 @@ Total: **26,744** lines of code across **118** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.7 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,199 · **Forks**: 790 · **Open issues**: 418 · **Contributors**: 96
+- **Stars**: 23,200 · **Forks**: 791 · **Open issues**: 418 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 279 · **Open PRs**: 29 · **Closed issues**: 256 · **Open issues**: 162 · **Commits**: 2440
+- **Releases**: 0 · **Merged PRs**: 279 · **Open PRs**: 30 · **Closed issues**: 256 · **Open issues**: 162 · **Commits**: 2440
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 8 | 11 | 3 | 1 | 11 |
-| last60d | 2026-11-01 | 0 | 12 | 15 | 3 | 2 | 17 |
-| 90d | 2026-10-02 | 0 | 20 | 15 | 4 | 2 | 28 |
-| last180d | 2026-07-04 | 0 | 28 | 18 | 9 | 5 | 38 |
-| 360d | 2026-01-05 | 0 | 44 | 21 | 12 | 6 | 68 |
-| last720d | 2025-01-10 | 0 | 109 | 25 | 43 | 26 | 646 |
+| 30d | 2026-12-02 | 0 | 8 | 12 | 3 | 1 | 11 |
+| last60d | 2026-11-02 | 0 | 12 | 16 | 3 | 2 | 17 |
+| 90d | 2026-10-03 | 0 | 20 | 16 | 4 | 2 | 28 |
+| last180d | 2026-07-05 | 0 | 28 | 19 | 9 | 5 | 38 |
+| 360d | 2026-01-06 | 0 | 44 | 22 | 12 | 6 | 68 |
+| last720d | 2025-01-11 | 0 | 109 | 26 | 43 | 26 | 646 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for magic-wormhole lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T03:56:54Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T04:09:42Z._
